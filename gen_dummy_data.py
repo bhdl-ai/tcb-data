@@ -3,7 +3,6 @@ import pandas as pd
 from faker import Faker
 from datetime import date
 import random
-import ace_tools as tools
 
 fake = Faker()
 np.random.seed(123)
@@ -314,4 +313,4 @@ file_path = "/mnt/data/user_feature_snapshot.csv"
 df.to_csv(file_path, index=False)
 
 # Display first 10 rows to user
-tools.display_dataframe_to_user("User Feature Snapshot (First 10)", df.head(10))
+# tools.display_dataframe_to_user("User Feature Snapshot (First 10)", df.head(10))
