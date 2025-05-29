@@ -17,7 +17,7 @@ def main():
     # Initialize crawlers
     crawlers = [
         CardCrawler(),
-        LoanCrawler(),
+        # LoanCrawler(),
         # Add other crawlers here as they are implemented
     ]
     
