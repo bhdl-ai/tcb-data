@@ -75,3 +75,46 @@ CREATE TABLE user_feature_snapshot (
     external_credit_score INT,
     utility_payment_consistency FLOAT
 );
+
+CREATE TABLE customers (
+    user_id              TEXT,
+    age                  DOUBLE PRECISION,
+    occupation           TEXT,
+    income_tier          TEXT,
+    marital_status       TEXT,
+    household_size       DOUBLE PRECISION,
+    preferred_language   TEXT,
+    products             TEXT,
+    tenure_years         DOUBLE PRECISION,
+    avg_balance          DOUBLE PRECISION,
+    cc_limit_util        TEXT,
+    mortgage_outstanding DOUBLE PRECISION,
+    investments_aum      DOUBLE PRECISION,
+    monthly_salary       DOUBLE PRECISION,
+    top_mcc              TEXT,
+    ecom_pos_ratio       DOUBLE PRECISION,
+    overseas_share       DOUBLE PRECISION,
+    avg_bill_pay_amt     DOUBLE PRECISION,
+    cash_wd_freq         DOUBLE PRECISION,
+    mobile_login_freq    DOUBLE PRECISION,
+    days_since_push      DOUBLE PRECISION,
+    preferred_channel    TEXT,
+    offer_ctr            DOUBLE PRECISION,
+    offer_accepts        DOUBLE PRECISION,
+    offer_fatigue        DOUBLE PRECISION,
+    declined_offer_cat   TEXT,
+    day_time             TEXT,
+    season_flag          TEXT,
+    geo_region           TEXT,
+    weather              TEXT,
+    rt_spending_trigger  TEXT,
+    clv_score            DOUBLE PRECISION,
+    churn_risk           DOUBLE PRECISION,
+    propensity_scores    TEXT,
+    price_sensitivity    DOUBLE PRECISION,
+    peer_cluster_vec     TEXT,
+    usage_journey        TEXT
+);
+
+ALTER TABLE customers
+    OWNER TO bhdl;
