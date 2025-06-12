@@ -1,0 +1,19 @@
+curl --location 'https://techcombank.com/content/_cq_graphql/techcombank/endpoint.json' \
+--header 'accept: */*' \
+--header 'accept-language: vi-VN,vi;q=0.9,en-GB;q=0.8,en;q=0.7,fr-FR;q=0.6,fr;q=0.5,en-US;q=0.4' \
+--header 'content-type: application/json; charset=UTF-8' \
+--header 'dnt: 1' \
+--header 'origin: https://techcombank.com' \
+--header 'priority: u=1, i' \
+--header 'referer: https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung' \
+--header 'sec-ch-ua: "Chromium";v="136", "Google Chrome";v="136", "Not.A/Brand";v="99"' \
+--header 'sec-ch-ua-mobile: ?0' \
+--header 'sec-ch-ua-platform: "Linux"' \
+--header 'sec-fetch-dest: empty' \
+--header 'sec-fetch-mode: cors' \
+--header 'sec-fetch-site: same-origin' \
+--header 'sec-gpc: 1' \
+--header 'user-agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36' \
+--header 'x-requested-with: XMLHttpRequest' \
+--header 'Cookie: _gcl_au=1.1.2091132505.1747414817' \
+--data '{"query":"query getCreditDebitCardList($cardType: StringArrayFilter, $cardId: IntFilter, $cfPath: ID, $logOp: LogOp) {\n      credit_debitCardDetailContentFragmentList(\n        filter: {cardType: $cardType, _path: {_expressions: [{value: $cfPath, _operator: STARTS_WITH}]}, _logOp: $logOp, cardId: $cardId}\n\t\tsort: \"cardId ASC\"\n      ) {\n        items {\n          cardId\n          cardType\n          cardNudgeType\n          displaySpecialOffer\n          cardImage {\n            ... on ImageRef {\n              _publishUrl\n              _path\n            }\n          }\n          cardBackgroundColor\n          addToCompareLabel\n          addedLabelText\n          icon {\n            ... on ImageRef {\n              _publishUrl\n            }\n            ... on DocumentRef {\n              _publishUrl\n            }\n          }\n          iconAtlText\n          cardTitle\n          notesText\n          findoutLabelText\n          findoutMoreInternalLink {\n            ... on PageRef {\n              _publishUrl\n            }\n          }\n          findoutMoreExternalLink\n          findoutMoreTarget\n          findoutMoreNoFollow\n          compareTextDetailsFor {\n            html\n          }\n          outStandingOffers {\n            html\n          }\n          utilities {\n            html\n          }\n          appilicationConditions {\n            html\n          }\n          feeInterest {\n            html\n          }\n          cardOffers {\n            html\n          }\n          learnMoreLabelText\n          learnMoreInternalLink {\n            ... on PageRef {\n              _publishUrl\n            }\n          }\n          learnMoreExternalLink\n          learnMoreTarget\n          learnMoreNoFollow\n          registerNowLabel\n          registerNowCTA\n          applynowLabelText\n        }\n      }\n    }\n    ","variables":{"logOp":"OR","cfPath":"/content/dam/techcombank/master-data/cards/vi/credit-cards"}}'

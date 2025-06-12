@@ -1,0 +1,263 @@
+{
+    "data": {
+        "credit_debitCardDetailContentFragmentList": {
+            "items": [
+                {
+                    "cardId": 2,
+                    "cardType": [
+                        "techcombank:card-types/vi/credit-card/tich-diem-chi-tieu",
+                        "techcombank:card-types/vi/credit-card/hoan-tien"
+                    ],
+                    "cardNudgeType": [
+                        "techcombank:card-types/nudge-type/---c-y-u-th-ch"
+                    ],
+                    "displaySpecialOffer": true,
+                    "cardImage": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/com_img/image-the-dung-priority-signature.png",
+                        "_path": "/content/dam/techcombank/public-site/com_img/image-the-dung-priority-signature.png"
+                    },
+                    "cardBackgroundColor": "rgb(227, 235, 233)",
+                    "addToCompareLabel": "Thêm để so sánh",
+                    "addedLabelText": "Đã thêm",
+                    "icon": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/plus_1e4229dc52.svg"
+                    },
+                    "iconAtlText": null,
+                    "cardTitle": "Thẻ tín dụng Techcombank Priority Visa Signature",
+                    "notesText": [
+                        "Hoàn tiền lên tới 5 triệu VND/ tháng, tới 10% tại các lĩnh vực nhà hàng, du lịch, khách sạn",
+                        "Đặc quyền sử dụng phòng chờ sân bay miễn phí",
+                        "Phí giao dịch ngoại tệ chỉ 1.1%",
+                        "Miễn lãi đến 55 ngày"
+                    ],
+                    "findoutLabelText": "Tìm hiểu thêm",
+                    "findoutMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-priority-visa-signature.html"
+                    },
+                    "findoutMoreExternalLink": null,
+                    "findoutMoreTarget": false,
+                    "findoutMoreNoFollow": false,
+                    "compareTextDetailsFor": {
+                        "html": "<ul>\n<li>Thẻ tín dụng dành riêng cho khách hàng ưu tiên Techcombank Private và Techcombank Priority với đặc quyền tài chính, thanh toán, hoàn tiền vượt trội</li>\n</ul>\n"
+                    },
+                    "outStandingOffers": {
+                        "html": "<ul>\n<li>Đặc quyền sử dụng phòng chờ sân bay miễn phí</li>\n<li>Hoàn tiền tới 10% tại các lĩnh vực nhà hàng, khách sạn, du lịch</li>\n<li>Miễn lãi đến 55 ngày</li>\n<li>Phí giao dịch ngoại tệ chỉ 1.1%&nbsp;</li>\n</ul>\n"
+                    },
+                    "utilities": {
+                        "html": null
+                    },
+                    "appilicationConditions": {
+                        "html": "<ul>\n<li>Khách hàng ưu tiên là hội viên Techcombank Private, Techcombank Priority</li>\n<li>Cá nhân là người Việt Nam và người nước ngoài trong độ tuổi từ 18 - 68 tuổi đang sinh sống tại tỉnh/thành phố mà Techcombank hoạt động</li>\n</ul>\n"
+                    },
+                    "feeInterest": {
+                        "html": "<ul>\n<li>Phí phát hành miễn phí</li>\n<li>Phí thường niên: miễn phí cho khách hàng ưu tiên Techcombank Private/ Techcombank Priority</li>\n<li>Phí giao dịch ngoại tệ 1.1% số tiền giao dịch</li>\n</ul>\n"
+                    },
+                    "cardOffers": {
+                        "html": "<ul>\n<li>-</li>\n</ul>\n"
+                    },
+                    "learnMoreLabelText": "Tìm hiểu thêm",
+                    "learnMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-priority-visa-signature.html"
+                    },
+                    "learnMoreExternalLink": null,
+                    "learnMoreTarget": true,
+                    "learnMoreNoFollow": false,
+                    "registerNowLabel": "Đăng ký",
+                    "registerNowCTA": true,
+                    "applynowLabelText": "Đăng ký ngay"
+                },
+                {
+                    "cardId": 1,
+                    "cardType": [
+                        "techcombank:card-types/vi/credit-card/hoan-tien"
+                    ],
+                    "cardNudgeType": [
+                        "techcombank:card-types/nudge-type/moi-nhat"
+                    ],
+                    "displaySpecialOffer": false,
+                    "cardImage": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/en/images/personal-banking/Private-card1-2522dca209-8b51d73c1d.png",
+                        "_path": "/content/dam/techcombank/public-site/en/images/personal-banking/Private-card1-2522dca209-8b51d73c1d.png"
+                    },
+                    "cardBackgroundColor": "rgb(242, 242, 240)",
+                    "addToCompareLabel": "Thêm để so sánh",
+                    "addedLabelText": "Đã thêm",
+                    "icon": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/plus_1e4229dc52.svg"
+                    },
+                    "iconAtlText": null,
+                    "cardTitle": "Thẻ tín dụng Techcombank Visa Infinite",
+                    "notesText": [
+                        "Hạn mức tín dụng cao, tối thiểu 1 tỷ đồng",
+                        "Không giới hạn vào phòng chờ sân bay thương gia",
+                        "Đặc quyền ẩm thực thượng lưu và du lịch nghỉ dưỡng cao cấp",
+                        "Hỗ trợ làm thủ tục, nhập cảnh nhanh"
+                    ],
+                    "findoutLabelText": "Tìm hiểu thêm",
+                    "findoutMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-private-visa-infinite.html"
+                    },
+                    "findoutMoreExternalLink": null,
+                    "findoutMoreTarget": false,
+                    "findoutMoreNoFollow": false,
+                    "compareTextDetailsFor": {
+                        "html": "<ul>\n<li>Dòng thẻ tín dụng đẳng cấp thế giới được phát hành giới hạn, dành riêng cho một trong số ít hội viên cao cấp nhất tại Việt Nam với những đặc quyền xứng tầm đẳng cấp</li>\n</ul>\n"
+                    },
+                    "outStandingOffers": {
+                        "html": "<ul>\n<li>-</li>\n</ul>\n"
+                    },
+                    "utilities": {
+                        "html": null
+                    },
+                    "appilicationConditions": {
+                        "html": "<ul>\n<li>-</li>\n</ul>\n"
+                    },
+                    "feeInterest": {
+                        "html": "<ul>\n<li>-</li>\n</ul>\n"
+                    },
+                    "cardOffers": {
+                        "html": "<ul>\n<li>-</li>\n</ul>\n"
+                    },
+                    "learnMoreLabelText": "Tìm hiểu thêm",
+                    "learnMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-private-visa-infinite.html"
+                    },
+                    "learnMoreExternalLink": null,
+                    "learnMoreTarget": true,
+                    "learnMoreNoFollow": false,
+                    "registerNowLabel": "Đăng ký",
+                    "registerNowCTA": true,
+                    "applynowLabelText": "Đăng ký ngay"
+                },
+                {
+                    "cardId": 3,
+                    "cardType": [
+                        "techcombank:card-types/vi/credit-card/tich-diem-chi-tieu",
+                        "techcombank:card-types/vi/credit-card/hoan-tien"
+                    ],
+                    "cardNudgeType": [
+                        "techcombank:card-types/nudge-type/---c-y-u-th-ch"
+                    ],
+                    "displaySpecialOffer": true,
+                    "cardImage": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/en/images/personal-banking/spend/card-2-26af705c9d.png",
+                        "_path": "/content/dam/techcombank/public-site/en/images/personal-banking/spend/card-2-26af705c9d.png"
+                    },
+                    "cardBackgroundColor": "rgb(227, 235, 233)",
+                    "addToCompareLabel": "Thêm để so sánh",
+                    "addedLabelText": "Đã thêm",
+                    "icon": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/en/images/personal-banking/spend/card-2-26af705c9d.png"
+                    },
+                    "iconAtlText": null,
+                    "cardTitle": "Thẻ tín dụng Techcombank Visa Signature",
+                    "notesText": [
+                        "Hoàn tiền lên tới 3 triệu VND/ tháng, tới 10% tại các lĩnh vực nhà hàng, du lịch, khách sạn",
+                        "Phí giao dịch ngoại tệ chỉ 1.1%",
+                        "Miễn lãi đến 55 ngày",
+                        "Đặc quyền bảo hiểm du lịch toàn cầu cho chủ thẻ và người thân lên tới 11,7 tỷ đồng "
+                    ],
+                    "findoutLabelText": "Tìm hiểu thêm",
+                    "findoutMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-visa-signature.html"
+                    },
+                    "findoutMoreExternalLink": null,
+                    "findoutMoreTarget": false,
+                    "findoutMoreNoFollow": false,
+                    "compareTextDetailsFor": {
+                        "html": "<ul>\n<li>Thẻ tốt nhất cho du lịch và ẩm thực</li>\n</ul>\n"
+                    },
+                    "outStandingOffers": {
+                        "html": "<ul>\n<li>Hoàn tiền tới 10% cho các giao dịch chi tiêu tại nhà hàng, du lịch, khách sạn</li>\n<li>Đặc quyền bảo hiểm du lịch toàn cầu cho chủ thẻ và người thân lên tới 10,5 tỷ đồng</li>\n<li>Miễn lãi đến 55 ngày</li>\n<li>Phí giao dịch ngoại tệ chỉ 1.1%&nbsp;</li>\n</ul>\n"
+                    },
+                    "utilities": {
+                        "html": null
+                    },
+                    "appilicationConditions": {
+                        "html": "<ul>\n<li>Thu nhập từ 40,000,000 VNĐ/tháng trở lên</li>\n<li>Cá nhân người Việt Nam và người nước ngoài trong độ tuổi từ 18-68 tuổi đang sinh sống tại tỉnh/ thành phố Techcombank hoạt động</li>\n</ul>\n"
+                    },
+                    "feeInterest": {
+                        "html": "<ul>\n<li>Phí phát hành miễn phí</li>\n<li>Phí thường niên: 1,499,000 VND</li>\n<li>Phí giao dịch ngoại tệ 1.1% số tiền giao dịch</li>\n</ul>\n"
+                    },
+                    "cardOffers": {
+                        "html": null
+                    },
+                    "learnMoreLabelText": "Tìm hiểu thêm",
+                    "learnMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-visa-signature.html"
+                    },
+                    "learnMoreExternalLink": null,
+                    "learnMoreTarget": true,
+                    "learnMoreNoFollow": false,
+                    "registerNowLabel": "Đăng ký",
+                    "registerNowCTA": true,
+                    "applynowLabelText": "Đăng ký ngay"
+                },
+                {
+                    "cardId": 4,
+                    "cardType": [
+                        "techcombank:card-types/vi/credit-card/tich-diem-chi-tieu",
+                        "techcombank:card-types/vi/credit-card/hoan-tien"
+                    ],
+                    "cardNudgeType": [
+                        "techcombank:card-types/nudge-type/---c-y-u-th-ch"
+                    ],
+                    "displaySpecialOffer": true,
+                    "cardImage": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/en/images/personal-banking/spend/techcombank-everyday-35d3280709.png",
+                        "_path": "/content/dam/techcombank/public-site/en/images/personal-banking/spend/techcombank-everyday-35d3280709.png"
+                    },
+                    "cardBackgroundColor": "rgb(221, 228, 231)",
+                    "addToCompareLabel": "Thêm để so sánh",
+                    "addedLabelText": "Đã thêm",
+                    "icon": {
+                        "_publishUrl": "https://techcombank.com/content/dam/techcombank/public-site/imported-assets/plus_1e4229dc52.svg"
+                    },
+                    "iconAtlText": null,
+                    "cardTitle": "Thẻ tín dụng Techcombank Everyday",
+                    "notesText": [
+                        "Tích điểm tới 8% giá trị giao dịch mua sắm trực tuyến",
+                        "Nhận mã giảm 50% trên Grab mỗi ngày",
+                        "Miễn phí phát hành thẻ",
+                        "Hoàn phí thường niên"
+                    ],
+                    "findoutLabelText": "Tìm hiểu thêm",
+                    "findoutMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-everyday.html"
+                    },
+                    "findoutMoreExternalLink": null,
+                    "findoutMoreTarget": false,
+                    "findoutMoreNoFollow": false,
+                    "compareTextDetailsFor": {
+                        "html": "<ul>\n<li>Thẻ tốt nhất cho chi tiêu thiết yếu</li>\n</ul>\n"
+                    },
+                    "outStandingOffers": {
+                        "html": "<ul>\n<li>Tích điểm tới 8% giá trị giao dịch mua sắm trực tuyến</li>\n<li>Nhận mã giảm 50% trên Grab mỗi ngày</li>\n<li>Miễn lãi đến 45 ngày</li>\n<li>Trả góp lãi suất 0%</li>\n</ul>\n"
+                    },
+                    "utilities": {
+                        "html": null
+                    },
+                    "appilicationConditions": {
+                        "html": "<ul>\n<li>Thu nhập từ 10,000,000 VND/tháng trở lên</li>\n<li>Cá nhân người Việt Nam và người nước ngoài trong độ tuổi từ 18-68 tuổi đang sinh sống tại tỉnh/ thành phố Techcombank hoạt động</li>\n</ul>\n"
+                    },
+                    "feeInterest": {
+                        "html": "<ul>\n<li>Phí phát hành miễn phí</li>\n<li>Phí thường niên 599,000 VND</li>\n<li>Phí giao dịch ngoại tệ 2.95% số tiền giao dịch</li>\n</ul>\n"
+                    },
+                    "cardOffers": {
+                        "html": "<ul>\n<li>-</li>\n</ul>\n"
+                    },
+                    "learnMoreLabelText": "Tìm hiểu thêm",
+                    "learnMoreInternalLink": {
+                        "_publishUrl": "https://techcombank.com/khach-hang-ca-nhan/chi-tieu/the/the-tin-dung/techcombank-everyday.html"
+                    },
+                    "learnMoreExternalLink": null,
+                    "learnMoreTarget": false,
+                    "learnMoreNoFollow": false,
+                    "registerNowLabel": "Đăng ký",
+                    "registerNowCTA": true,
+                    "applynowLabelText": "Đăng ký ngay"
+                }
+            ]
+        }
+    }
+}
